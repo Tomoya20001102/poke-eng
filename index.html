@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ポケモン英会話アプリ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>ポケモンと英会話しよう！</h1>
+        <div class="user-info">
+            <label for="userName">あなたの名前:</label>
+            <input type="text" id="userName" placeholder="例: Satoshi">
+            <label for="pokemonName">対話するポケモン:</label>
+            <input type="text" id="pokemonName" placeholder="例: Pikachu">
+            <button id="startButton">会話開始</button>
+        </div>
+        <div class="chat-area" id="chatArea">
+          <div id="pokemonImageArea" class="pokemon-image-area">
+          </div>
+        </div>
+        <div class="input-area">
+            <input type="text" id="userInput" placeholder="メッセージを入力...">
+            <button id="sendButton">送信</button>
+        </div>
+        <div class="user-info">
+            <label for="languageLevel">英語レベル:</label>
+            <select id="languageLevel">
+                <option value="beginner">初級</option>
+                <option value="intermediate">中級</option>
+                <option value="advanced">上級</option>
+            </select>
+        </div>
+    </div>
+
+    <script type="module" src="script/pokemon-data.js"></script>
+    <script type="module" src="script/api.js"></script>
+    <script type="module" src="script/main.js"></script>
+</body>
+</html>
